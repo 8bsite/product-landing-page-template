@@ -1,6 +1,6 @@
 # Free HTML product landing page template with scroll animations and no libraries
 
-Product landing page template: a free one-page HTML site for launching a physical device, from the hero to two priced finishes, a FAQ and a contact form. The demo is a smart-home remote in soft tactile grey, drawn in HTML and CSS. Its scroll motion runs on CSS with no JavaScript libraries, in one file of about 30 KB gzipped, with an AGENTS.md for Claude Code, Cursor or Codex.
+This product landing page template gives a hardware maker a free single-page HTML site, from the hero down to two priced finishes, a FAQ and a contact form. The sample product is a smart-home remote in soft tactile grey, drawn in HTML and CSS. CSS drives the scroll animation with no JavaScript libraries, in one file of roughly 30 KB gzipped. Claude Code, Cursor or Codex can use its AGENTS.md.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE) ![one HTML file: no build](https://img.shields.io/badge/one%20HTML%20file-no%20build-orange) ![dependencies: none](https://img.shields.io/badge/dependencies-none-brightgreen)
 
@@ -27,7 +27,7 @@ Then fill in the angle brackets and give your agent this prompt:
 Read AGENTS.md, then edit index.html. Turn this template into the launch page for <my product, who buys it, price per finish, ship date or waitlist, specs, terms, contacts, order URL>. Replace first the product name, price, ship date, key labels, the four mode captions, the three chords and the finish names. Motion is CSS scroll-driven animation plus the inline motion kit: keep the gate script in the head, the section ids, the data-8b-section and data-8b-motion attributes, the classes AGENTS.md lists, each mode item's data-dir, and hero followed by states; add no animation library. Never invent specs, prices, dates, reviews or contacts; ask me.
 ```
 
-Vibe coding with this product launch website template for Claude Code, Cursor or Codex starts with a fact sheet from the maker: product name, price per finish, bundle price, ship date, battery life, compatibility, payment and returns terms, studio town and contacts. The demo versions of all of these are invented, so the agent should ask for each one and never guess a spec. Then relabel the toggle keys, the four mode captions and the three chords with your product's own functions. Leave the ids, the gate script in the head and the classes AGENTS.md lists in place, and set the footer wordmark's --len number to its new character count.
+Vibe coding a gadget launch page from this product launch website template, with Cursor, Codex or Claude Code begins when the maker writes a fact sheet: product name, price per finish, bundle price, ship date, battery life, compatibility, payment and returns terms, studio town and contacts. Every demo value in that list is invented, so tell the agent to ask you about each and never guess a spec. After that, rename the toggle keys, the four mode captions and the three chords after what your own product does. Do not touch the ids, the classes AGENTS.md lists or the gate script in the head, and give the footer wordmark's --len number its new character count.
 
 No agent? Click **[Use this template](https://github.com/new?template_name=product-landing-page-template&template_owner=8bsite)**, edit `index.html` on GitHub and turn on **Settings > Pages**.
 
@@ -69,11 +69,11 @@ It is a page that presents one product and leads to one action, such as a pre-or
 Point the Pre-order buttons at your sign-up form or waitlist service. The nav and hero buttons scroll to the finishes now, and the two finish buttons scroll to the contact form. Then replace the price and the ship date, and connect the contact form to Formspree or Netlify Forms, or remove it.
 
 **Does the contact form send messages?**  
-No. The form checks that the name, email and message are filled in and the email looks valid, then shows a thank-you line and sends nothing. Connect Formspree or Netlify Forms, or remove the form with its script and keep the email link. Also edit the promised reply within a working day, which is demo text.
+No. The form checks that the name, email and message are filled in and the email looks valid, then a thank-you line appears and no message goes anywhere. To receive enquiries, wire the form to Formspree or Netlify Forms; to drop it, take out the form and its checking script, and the email link stays. Also edit the promised reply within a working day, which is demo text.
 
 ## Is it the right base?
 
-Pick this base when you sell a physical product and can explain it in a handful of ideas, each with its own section. This is the light build: the same look and scroll behaviour for the visitor, with no animation library and no script from a CDN. It downloads about 30 KB of code gzipped in one file; the GSAP version needs 76 KB and four more requests. For software, such as a SaaS product landing page, the [app](https://8b.com/templates/linea/) template is nearer. The weak spot is the hero: several animations press its round keys, so a speaker or lamp means redrawing the panel. There is no cart or checkout.
+Pick this base when you sell a physical product and can explain it in a handful of ideas, each with its own section. This is the lean build: a buyer sees the same design and scrolling, yet no library animates anything and no script arrives from a CDN. A visit costs about 30 KB of gzipped code in one file; the GSAP edition asks 76 KB and four extra requests. For software, such as a SaaS product landing page, the [app](https://8b.com/templates/linea/) template is nearer. The weak spot is the hero: several animations press its round keys, so a speaker or lamp means redrawing it. There is no cart or checkout.
 
 ## Before you publish
 
@@ -82,9 +82,9 @@ Pick this base when you sell a physical product and can explain it in a handful 
 
 ## Tech
 
-No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 126 KB, no build step. Chrome and Edge 111+, Safari 16.2+, Firefox 113+ (it uses color-mix(), container query units, cascade layers, small/dynamic viewport units). Without scroll-driven animations (Firefox today) the scroll motion and the smooth wheel are off and each section shows its finished layout, while any load-in or looping animation still plays; with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
+No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 144 KB, no build step. Chrome and Edge 111+, Safari 16.2+, Firefox 121+ (it uses color-mix(), container queries, container query units, :has(), cascade layers, small/dynamic viewport units). Without scroll-driven animations (Firefox today) the scroll motion and the smooth wheel are off and each section shows its finished layout (a load-in or a loop may still play); with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
 
-A GSAP build of the same page is [`index.gsap.html`](index.gsap.html): GSAP 3.13.0, ScrollTrigger, SplitText, Lenis 1.3.27 from jsDelivr, 117 KB; its scroll motion also plays in Firefox. Use one of the two files.
+A GSAP build of the same page is [`index.gsap.html`](index.gsap.html): GSAP 3.13.0, ScrollTrigger, SplitText, Lenis 1.3.27 from jsDelivr, 115 KB; its scroll motion also plays in Firefox. Use one of the two files.
 
 ## License
 

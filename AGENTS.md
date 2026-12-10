@@ -14,15 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The motion parts `motion-gate` (head: sets `data-8b-live` on `<html>` only with scroll-driven animation support and no reduced motion), `motion-kit` and `motion`, and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
-- Selectors the scripts use:
-  - `section-script:nav`: `.nav__open` `.nav__close`
-  - `section-script:states`: `.m-key-2`
-  - `section-script:contact`: `.contact__form` `.contact__status` `data-sent` `data-invalid`
-  - `scene-script:hero`: `.hero__stage` `.states__slot`
-  - `scene-script:dimmer`: `.dimmer__rig` `.dimmer__groove` `.dimmer__thumb`
-  - `scene-script:chords`: `.chords__track` `.chords__art` `.chords__contour`
-  - `scene-script:faq`: `.editions__key`
+- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - `style="--len:N"` = characters in that display line, spaces included: `HUSHKEY` is 7.
 - The product panel, the keys and the switches are HTML and CSS (with SVG outlines), not images: restyle them through the CSS variables and the .m-key* classes.
 - Colours and fonts are variables in `:root` (`data-8b-part="tokens"`): `--color-1` #e4e5e8 (page background, key faces), `--color-2` #232427 (body text, shadows), `--color-3` #fbfbfc (highlights on keys and headings), `--color-4` #8d8e93 (hairline outlines and contour lines), `--color-5` #55565b (embossed headings), `--color-6` #b4b5b9 (upper edge of the hero gradient), `--color-7` #2c2d31 (graphite FAQ, contact and footer bands), `--color-8` #a9abb0 (muted text on graphite), `--color-9` #121315 (deep shadows under graphite keys, buttons and headings); body text needs 4.5:1 contrast.
@@ -33,7 +25,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 - `data-8b-placeholder` (og-image, favicon, email, phone, form): real value in, attribute out; no value, remove the row (no image: drop `og:image`, set `twitter:card` to `summary`).
 - Pre-order buttons in the hero and the nav: now #editions; owner's target: your checkout, waitlist or store URL.
 - Pre-order Chalk / Pre-order Graphite in editions: now #contact; owner's target: the checkout URL of each finish.
-- The form in `#contact` (fields `name`, `email`, `topic`, `message`) sends nothing; `section-script:contact` handles its submit in the page (read it before you connect a service). Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it and the script.
+- The form in `#contact` (fields `name`, `email`, `topic`, `message`) sends nothing. Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it.
 - The name Hushkey (any letter case); the favicon letter and colours in `<link rel="icon">`.
 - Photos (8, Unsplash: modes 4, dimmer 1, material 3): `src`, no `srcset`/`sizes`, `width`/`height` to the ratio, `alt`, CREDITS.md.
 - `<title>`, meta description, og tags.
