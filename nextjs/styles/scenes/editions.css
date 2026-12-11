@@ -1,0 +1,16 @@
+/* scene:editions: from the HTML version's <style data-8b-part="scene:editions"> block */
+@layer template.scenes {
+[data-8b-live] #editions { view-timeline: --editions-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #editions .editions__list > li { view-timeline: --editions-item block; view-timeline-inset: 0; }
+[data-8b-live] #editions .editions__key > .m-key__cap > .m-key__dent, [data-8b-live] #editions .editions__key > .m-key__cap, [data-8b-live] #editions .editions__key { animation-timeline: --editions-t1; animation-range: cover calc(100% - 100vh) cover calc(100% - 88.8vh); }
+[data-8b-live] #editions .editions__key > .m-key__cap > .m-key__dent { animation-name: editions-span-m-key-dent-opacity; animation-timing-function: cubic-bezier(0.45, 0, 0.55, 1); animation-fill-mode: both; }
+[data-8b-live] #editions .editions__key > .m-key__cap { animation-name: editions-span-m-key-cap-scale; animation-timing-function: cubic-bezier(0.45, 0, 0.55, 1); animation-fill-mode: both; transform: none; }
+[data-8b-live] #editions .editions__key { animation-name: editions-span-m-key-translate; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; transform: none; }
+[data-8b-live] #editions .editions__list > li > .editions__panel { animation-name: editions-div-editions-panel-rotatex, editions-div-editions-panel-translate, editions-div-editions-panel-scale; animation-timeline: --editions-item; animation-range: cover 6vh cover 60vh; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+@keyframes editions-span-m-key-dent-opacity { 0% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes editions-span-m-key-cap-scale { 0% { scale: 1; } 100% { scale: 0.965; } }
+@keyframes editions-span-m-key-translate { 0% { translate: 0px 0px; } 100% { translate: 0px 8px; } }
+@keyframes editions-div-editions-panel-rotatex { 0% { rotate: x 66deg; } 100% { rotate: x 0deg; } }
+@keyframes editions-div-editions-panel-translate { 0% { translate: 0px 60px; } 100% { translate: 0px 0px; } }
+@keyframes editions-div-editions-panel-scale { 0% { scale: 0.9; } 100% { scale: 1; } }
+}

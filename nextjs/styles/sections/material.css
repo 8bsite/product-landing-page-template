@@ -1,0 +1,22 @@
+/* section:material: from the HTML version's <style data-8b-part="section:material"> block */
+@layer template.sections {
+#material { position: relative; padding: var(--space-1) 0; }
+#material .material__head { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 26px 56px; align-items: end; margin-bottom: 72px; }
+#material .material__list { display: grid; grid-template-columns: 0.8fr 1.1fr 1fr; gap: 48px; align-items: start; }
+#material .material__item { display: grid; justify-items: start; gap: 16px; }
+#material .material__item .m-tick { justify-self: center; }
+#material .material__photo { inline-size: 100%; }
+#material .material__item--pill .material__photo { aspect-ratio: 1 / 1.7; border-radius: var(--radius-1); }
+#material .material__item--circle { margin-top: 120px; }
+#material .material__item--circle .material__photo { aspect-ratio: 1; border-radius: 50%; }
+#material .material__item--square { margin-top: 40px; }
+#material .material__item--square .material__photo { aspect-ratio: 1; }
+#material .material__item h3 { margin-top: 6px; }
+@media (max-width: 899px) {
+  #material .material__head { grid-template-columns: minmax(0, 1fr); margin-bottom: 44px; }
+  #material .material__list { grid-template-columns: minmax(0, 1fr); gap: 52px; }
+  #material .material__item--pill .material__photo { aspect-ratio: 1 / 1.25; inline-size: 78%; justify-self: center; }
+  #material .material__item--circle, #material .material__item--square { margin-top: 0; }
+  #material .material__item--circle .material__photo { inline-size: 86%; justify-self: center; }
+}
+}

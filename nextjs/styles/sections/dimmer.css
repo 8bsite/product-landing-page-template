@@ -1,0 +1,27 @@
+/* section:dimmer: from the HTML version's <style data-8b-part="section:dimmer"> block */
+@layer template.sections {
+#dimmer { position: relative; padding: var(--space-1) 0; }
+#dimmer .dimmer__head { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 26px 56px; align-items: end; margin-bottom: 56px; }
+#dimmer .dimmer__rig { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 34px; align-items: stretch; }
+#dimmer .dimmer__photo { aspect-ratio: 16 / 9; }
+#dimmer .dimmer__fader { display: grid; grid-template-rows: auto 1fr auto; justify-items: center; gap: 18px; font-size: 16px; }
+#dimmer .dimmer__groove { position: relative; inline-size: 64px; block-size: 100%; min-block-size: 220px; padding: 8px; border-radius: var(--radius-1); box-shadow: var(--shadow-3); }
+#dimmer .dimmer__thumb { position: absolute; left: 8px; right: 8px; top: 8px; block-size: 92px; border-radius: var(--radius-1); background: linear-gradient(180deg, var(--color-3), var(--color-1) 62%, color-mix(in srgb, var(--color-1), var(--color-2) 6%)); box-shadow: var(--shadow-1); }
+#dimmer .dimmer__thumb::after { content: ""; position: absolute; left: 30%; right: 30%; top: 50%; block-size: 1.5px; background: var(--color-4); }
+#dimmer .dimmer__steps { flex-direction: column; }
+#dimmer .dimmer__steps .m-key { inline-size: 3.3em; }
+#dimmer .dimmer__notes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; margin-top: 56px; }
+#dimmer .dimmer__note { display: grid; gap: 10px; padding-top: 18px; border-top: 1.5px solid var(--color-4); }
+@media (max-width: 899px) {
+  #dimmer .dimmer__head { grid-template-columns: minmax(0, 1fr); margin-bottom: 36px; }
+  #dimmer .dimmer__rig { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  #dimmer .dimmer__photo { aspect-ratio: 4 / 3.4; }
+  #dimmer .dimmer__fader { grid-template-rows: none; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 14px; }
+  #dimmer .dimmer__groove { inline-size: 100%; block-size: 60px; min-block-size: 0; }
+  #dimmer .dimmer__thumb { left: auto; right: 8px; top: 8px; bottom: 8px; inline-size: 84px; block-size: auto; }
+  #dimmer .dimmer__thumb::after { left: 50%; right: auto; top: 30%; bottom: 30%; inline-size: 1.5px; block-size: auto; }
+  #dimmer .dimmer__steps { flex-direction: row; }
+  #dimmer .dimmer__fader .m-tick { display: none; }
+  #dimmer .dimmer__notes { grid-template-columns: minmax(0, 1fr); gap: 22px; margin-top: 40px; }
+}
+}

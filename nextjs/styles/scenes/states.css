@@ -1,0 +1,11 @@
+/* scene:states: from the HTML version's <style data-8b-part="scene:states"> block */
+@layer template.scenes {
+[data-8b-live] #states { view-timeline: --states-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #states .states__keys > li { --states-wave: calc(mod(var(--i, 0), 4) + round(down, var(--i, 0) / 4)); }
+[data-8b-live] #states .states__keys > li > .m-key-2 { animation-name: states-key-swell, states-key-lift; animation-timeline: --states-t1; animation-range: cover calc(75vh * (0.08 + var(--states-wave) * 0.09) / 1.01) cover calc(75vh * (0.58 + var(--states-wave) * 0.09) / 1.01); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; will-change: transform; }
+@keyframes states-key-swell { 0% { scale: 0.58; } 100% { scale: 1; } }
+@keyframes states-key-lift { 0% { translate: 0px 34px; } 100% { translate: 0px 0px; } }
+@media (max-width: 899px) {
+  [data-8b-live] #states .states__keys > li { --states-wave: calc(mod(var(--i, 0), 2) + round(down, var(--i, 0) / 2)); }
+}
+}

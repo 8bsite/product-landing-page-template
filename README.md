@@ -63,10 +63,10 @@ No agent? Click **[Use this template](https://github.com/new?template_name=produ
 ## Questions
 
 **What is a product landing page, and is this one built for hardware?**  
-It is a page that presents one product and leads to one action, such as a pre-order or a waitlist sign-up. This one is built for a physical device: a hero, six sections that each show one idea, two priced finishes, six FAQ answers and a contact form, all on one [long scrolling page](https://8b.com/templates/one-page/).
+It is a page that presents one product and leads to one action, such as a pre-order or a waitlist sign-up. This one is built for a physical device: a hero, six sections that each show one idea, two priced finishes, six FAQ answers and a contact form, all on one long scrolling page, which makes it an [HTML one page template](https://8b.com/templates/one-page/) for a device launch.
 
 **How to create a waitlist landing page from this template?**  
-Point the Pre-order buttons at your sign-up form or waitlist service. The nav and hero buttons scroll to the finishes now, and the two finish buttons scroll to the contact form. Then replace the price and the ship date, and connect the contact form to Formspree or Netlify Forms, or remove it.
+Point the Pre-order buttons at your sign-up form or waitlist service. The nav and hero buttons scroll to the finishes now, and the two finish buttons scroll to the contact form. Then replace the price and the ship date, and connect the contact form to Formspree or Netlify Forms, or remove it. The repository's nextjs folder ports it to React 19 as a [React landing page design for a gadget](https://8b.com/templates/react-landing-page/), with one component per section.
 
 **Does the contact form send messages?**  
 No. The form checks that the name, email and message are filled in and the email looks valid, then a thank-you line appears and no message goes anywhere. To receive enquiries, wire the form to Formspree or Netlify Forms; to drop it, take out the form and its checking script, and the email link stays. Also edit the promised reply within a working day, which is demo text.
@@ -79,6 +79,15 @@ Pick this base when you sell a physical product and can explain it in a handful 
 
 - Replace what is marked `data-8b-placeholder` (social preview image, favicon, email, phone, form) and the invented demo facts; [AGENTS.md](AGENTS.md) lists them.
 - The form sends nothing yet: connect it to Formspree or Netlify Forms, or remove it.
+
+## Next.js version
+
+The same page as a Next.js 16 project (React 19, TypeScript, Tailwind CSS v4 set up, static export) is in [`nextjs/`](nextjs/), with its own README.md and AGENTS.md:
+
+```bash
+npx degit 8bsite/product-landing-page-template/nextjs my-site
+cd my-site && npm install && npm run dev
+```
 
 ## Tech
 

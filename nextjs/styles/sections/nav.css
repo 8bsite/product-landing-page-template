@@ -1,0 +1,25 @@
+/* section:nav: from the HTML version's <style data-8b-part="section:nav"> block */
+@layer template.sections {
+#nav .nav__bar { position: fixed; inset: 14px var(--space-2) auto; z-index: 50; max-inline-size: 1184px; margin-inline: auto; display: flex; align-items: center; gap: 24px; min-height: 64px; padding: 6px 6px 6px 26px; border-radius: var(--radius-1); }
+#nav .nav__brand { font-family: var(--font-1); font-stretch: 75%; font-weight: 700; font-size: 26px; line-height: 1; letter-spacing: .03em; color: var(--color-5); text-shadow: var(--shadow-6); text-decoration: none; }
+#nav .nav__links { margin-left: auto; }
+#nav .nav__links ul { display: flex; gap: 26px; }
+#nav .nav__links .m-link { font-size: 15px; }
+#nav .nav__cta { min-height: 50px; font-size: 15px; }
+#nav .nav__open, #nav .nav__close { display: none; font-size: 12px; }
+#nav .nav__menu-title { display: none; }
+@media (max-width: 899px) {
+  #nav .nav__bar { min-height: 60px; gap: 10px; padding-left: 20px; }
+  #nav .nav__brand { font-size: 24px; }
+  #nav .nav__cta { margin-left: auto; min-height: 46px; padding-inline: 20px; }
+  #nav .nav__open { display: inline-grid; inline-size: 46px; font-size: 10px; }
+  #nav .nav__links { position: fixed; inset: 0; z-index: 60; display: none; margin: 0; padding: 26px var(--space-2) 40px; background: var(--color-1); overflow-y: auto; }
+  #nav[data-open] .nav__links { display: grid; align-content: start; gap: 40px; }
+  #nav .nav__menu-head { display: flex; align-items: center; justify-content: space-between; }
+  #nav .nav__menu-title { display: block; font-family: var(--font-1); font-stretch: 75%; font-weight: 700; font-size: 26px; color: var(--color-5); text-shadow: var(--shadow-6); }
+  #nav .nav__close { display: inline-grid; inline-size: 46px; font-size: 10px; }
+  #nav .nav__links ul { flex-direction: column; gap: 6px; }
+  #nav .nav__links .m-link { font-family: var(--font-1); font-stretch: 75%; font-size: 44px; font-weight: 700; padding-bottom: 6px; }
+}
+@media (min-width: 900px) { #nav .nav__menu-head { display: none; } }
+}

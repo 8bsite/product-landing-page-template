@@ -1,0 +1,20 @@
+/* scene:dimmer: from the HTML version's <style data-8b-part="scene:dimmer"> block */
+@layer template.scenes {
+[data-8b-live] #dimmer .dimmer__rig { view-timeline: --dimmer-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #dimmer .m-photo > img, [data-8b-live] #dimmer .dimmer__thumb, [data-8b-live] #dimmer .dimmer__plus > .m-key__cap > .m-key__dent, [data-8b-live] #dimmer .dimmer__plus > .m-key__cap { animation-timeline: --dimmer-t1; animation-range: cover 15vh cover 86vh; animation-fill-mode: both; }
+[data-8b-live] #dimmer .m-photo > img { animation-name: dimmer-figure-m-photo-img-filter; animation-timing-function: cubic-bezier(0.3333, 0, 0.6667, 0.3333); }
+[data-8b-live] #dimmer .dimmer__thumb { animation-timing-function: linear; transform: none; }
+[data-8b-live] #dimmer .dimmer__plus > .m-key__cap > .m-key__dent { animation-name: dimmer-span-m-key-dent-opacity; animation-timing-function: cubic-bezier(0.45, 0, 0.55, 1); }
+[data-8b-live] #dimmer .dimmer__plus > .m-key__cap { animation-name: dimmer-span-m-key-cap-scale; animation-timing-function: cubic-bezier(0.45, 0, 0.55, 1); transform: none; }
+@keyframes dimmer-figure-m-photo-img-filter { 0% { filter: grayscale(1) brightness(0.34); } 100% { filter: grayscale(0) brightness(1); } }
+@keyframes dimmer-span-dimmer-thumb-translate-d { 0% { translate: 0px var(--dimmer-travel, 0px); } 100% { translate: 0px 0px; } }
+@keyframes dimmer-span-dimmer-thumb-translate-m { 0% { translate: var(--dimmer-travel, 0px) 0px; } 100% { translate: 0px 0px; } }
+@keyframes dimmer-span-m-key-dent-opacity { 0% { opacity: 0; } 8% { opacity: 1; } 92% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes dimmer-span-m-key-cap-scale { 0% { scale: 1; } 8% { scale: 0.965; } 92% { scale: 0.965; } 100% { scale: 1; } }
+@media (min-width: 900px) {
+  [data-8b-live] #dimmer .dimmer__thumb { animation-name: dimmer-span-dimmer-thumb-translate-d; }
+}
+@media (max-width: 899px) {
+  [data-8b-live] #dimmer .dimmer__thumb { animation-name: dimmer-span-dimmer-thumb-translate-m; }
+}
+}

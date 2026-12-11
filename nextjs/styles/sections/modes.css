@@ -1,0 +1,32 @@
+/* section:modes: from the HTML version's <style data-8b-part="section:modes"> block */
+@layer template.sections {
+#modes { position: relative; padding: var(--space-1) 0 calc(var(--space-1) * .6); }
+#modes .modes__head { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 26px 56px; align-items: end; margin-bottom: 64px; }
+#modes .modes__stage { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 56px; align-items: start; }
+#modes .modes__pad { position: relative; inline-size: 26em; block-size: 26em; font-size: clamp(9px, .95vw, 13px); justify-self: center; }
+#modes .modes__diamond { position: absolute; inset: 6.25em; border: 1.5px solid var(--color-4); border-radius: 3.6em; transform: rotate(45deg); }
+#modes .modes__pad .m-key { position: absolute; inline-size: 5em; }
+#modes .modes__k-up { left: 10.5em; top: 4.7em; }
+#modes .modes__k-left { left: 4.7em; top: 10.5em; }
+#modes .modes__k-ok { left: 10.5em; top: 10.5em; }
+#modes .modes__k-right { left: 16.3em; top: 10.5em; }
+#modes .modes__k-down { left: 10.5em; top: 16.3em; }
+#modes .modes__k-ok .m-key__label { font-size: 1.3em; color: var(--color-5); }
+#modes .modes__dir { position: absolute; color: var(--color-2); }
+#modes .modes__dir--up { left: 50%; top: 0; transform: translateX(-50%); }
+#modes .modes__dir--right { right: 0; top: 50%; transform: translateY(-50%); }
+#modes .modes__dir--down { left: 50%; bottom: 0; transform: translateX(-50%); }
+#modes .modes__dir--left { left: 0; top: 50%; transform: translateY(-50%); }
+#modes .modes__hint { margin-top: 18px; text-align: center; }
+#modes .modes__list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
+#modes .modes__item { position: relative; display: grid; }
+#modes .modes__photo { aspect-ratio: 4 / 3; }
+#modes .modes__caption { position: relative; margin: -46px 18px 0; padding: 20px 22px 22px; display: grid; gap: 8px; border-radius: var(--radius-2); }
+#modes .modes__caption .m-text-8 { color: var(--color-5); }
+@media (max-width: 899px) {
+  #modes .modes__head { grid-template-columns: minmax(0, 1fr); margin-bottom: 40px; }
+  #modes .modes__stage { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+  #modes .modes__pad { font-size: min(11px, calc((100vw - 32px) / 27)); }
+  #modes .modes__list { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+}
+}

@@ -1,0 +1,22 @@
+/* section:quiet: from the HTML version's <style data-8b-part="section:quiet"> block */
+@layer template.sections {
+#quiet { position: relative; padding: var(--space-1) 0; }
+#quiet .quiet__lines { display: grid; gap: 14px; }
+#quiet .quiet__line { display: flex; align-items: flex-end; gap: 28px; font-size: clamp(54px, 9.4vw, 148px); line-height: .92; }
+#quiet .quiet__line:nth-child(2) { margin-left: 14%; }
+#quiet .quiet__line:nth-child(3) { margin-left: 5%; }
+#quiet .quiet__off { display: inline-grid; justify-items: center; gap: 0; margin-bottom: .14em; font-size: 15px; flex: none; }
+#quiet .quiet__off .m-key { inline-size: 3em; }
+#quiet .quiet__off .m-tick { color: var(--color-2); }
+#quiet .quiet__off .m-tick__line { block-size: 22px; }
+#quiet .quiet__line > span:first-child { display: inline-block; }
+#quiet .quiet__text { margin: 56px 0 0 auto; max-width: 30em; }
+@media (max-width: 899px) {
+  #quiet .quiet__line { flex-wrap: wrap; gap: 4px 16px; font-size: clamp(46px, 13.4vw, 80px); }
+  #quiet .quiet__line:nth-child(2), #quiet .quiet__line:nth-child(3) { margin-left: 0; }
+  #quiet .quiet__off { display: flex; align-items: center; gap: 10px; margin: 0 0 0 auto; font-size: 12px; }
+  #quiet .quiet__off .m-tick__line { display: none; }
+  #quiet .quiet__off .m-key { inline-size: 2.6em; }
+  #quiet .quiet__text { margin-top: 40px; }
+}
+}

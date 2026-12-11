@@ -1,0 +1,12 @@
+/* scene:faq: from the HTML version's <style data-8b-part="scene:faq"> block */
+@layer template.scenes {
+@media (prefers-reduced-motion: no-preference) {
+  [data-8b-live] #faq .faq__flood { top: calc(-1 * var(--faq-reach, 0px)); }
+}
+}
+@layer template.scenes {
+[data-8b-live] #faq { view-timeline: --faq-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #faq .faq__flood { animation-name: faq-flood-pour, faq-flood-spread; animation-timeline: --faq-t1, --faq-t1; animation-range: cover 0% cover calc(70vh * var(--faq-split, .34)), cover calc(70vh * var(--faq-split, .34)) cover 70vh; animation-timing-function: cubic-bezier(0.12, 0, 0.39, 0), linear; animation-fill-mode: both, forwards; }
+@keyframes faq-flood-pour { 0% { clip-path: circle(var(--faq-r0, 40px) at var(--faq-x, 50%) 0px); } 100% { clip-path: circle(var(--faq-mid, 600px) at var(--faq-x, 50%) 0px); } }
+@keyframes faq-flood-spread { 0% { clip-path: circle(var(--faq-mid, 600px) at var(--faq-x, 50%) 0px); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); } 99.998% { clip-path: circle(var(--faq-r1, 2000px) at var(--faq-x, 50%) 0px); } 100% { clip-path: none; } }
+}

@@ -1,0 +1,7 @@
+/* scene:footer: from the HTML version's <style data-8b-part="scene:footer"> block */
+@layer template.scenes {
+@property --footer-k { syntax: '<number>'; inherits: false; initial-value: 1; }
+[data-8b-live] #footer { --ease-power2-inout: linear(0, 0.0001, 0.0005, 0.0017, 0.004, 0.0078, 0.0135, 0.0214, 0.032, 0.0456, 0.0625, 0.0832, 0.108, 0.1373, 0.1715, 0.2109, 0.256, 0.3071, 0.3645, 0.4287, 0.5, 0.5713, 0.6355, 0.6929, 0.744, 0.7891, 0.8285, 0.8627, 0.892, 0.9168, 0.9375, 0.9544, 0.968, 0.9786, 0.9865, 0.9922, 0.996, 0.9983, 0.9995, 0.9999, 1); view-timeline: --footer-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #footer .footer__mark .c { --footer-span: calc((var(--n) - 1) * 0.1 + 0.36); text-shadow: 0 calc(2px * var(--footer-k)) 1px color-mix(in srgb, var(--color-3) 12%, transparent), 0 calc(-1px * var(--footer-k)) 1px var(--color-9); display: inline-block; position: relative; animation-name: footer-letter-press; animation-timeline: --footer-t1; animation-range: cover calc(15vh + (100% - 115vh) * var(--i) * 0.1 / var(--footer-span)) cover calc(15vh + (100% - 115vh) * (var(--i) * 0.1 + 0.36) / var(--footer-span)); animation-timing-function: var(--ease-power2-inout); animation-fill-mode: both; }
+@keyframes footer-letter-press { 0% { translate: 0px -0.16em; color: var(--color-8); --footer-k: -1; } 100% { translate: 0px 0px; --footer-k: 1; } }
+}

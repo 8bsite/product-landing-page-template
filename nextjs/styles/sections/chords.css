@@ -1,0 +1,27 @@
+/* section:chords: from the HTML version's <style data-8b-part="section:chords"> block */
+@layer template.sections {
+#chords { position: relative; padding: var(--space-1) 0; overflow-x: clip; }
+#chords .chords__head { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 26px 56px; align-items: end; }
+#chords .chords__stage { display: grid; justify-items: center; gap: 18px; padding: 48px 0 24px; }
+#chords .chords__art { position: relative; inline-size: 36em; block-size: 34em; font-size: clamp(9px, min(1.26vw, calc((100vh - 240px) / 34)), 17px); }
+#chords .chords__contour { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; overflow: visible; }
+#chords .chords__contour path { fill: none; stroke: var(--color-4); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+#chords .chords__art .m-key { position: absolute; }
+#chords .chords__a { left: 11em; top: 6em; inline-size: 18em; }
+#chords .chords__b { left: 7.35em; top: 20.51em; inline-size: 10em; }
+#chords .chords__a .m-key__label { font-size: 2.4em; color: var(--color-5); }
+#chords .chords__b .m-key__label { font-size: 1.6em; color: var(--color-5); }
+#chords .chords__result { text-align: center; }
+#chords .chords__result strong { color: var(--color-2); font-weight: inherit; }
+#chords .chords__list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; margin-top: 40px; }
+#chords .chords__item { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 18px; align-items: start; }
+#chords .chords__mini { inline-size: 76px; block-size: 76px; overflow: visible; }
+#chords .chords__mini path { fill: none; stroke: var(--color-4); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+#chords .chords__mini circle { fill: var(--color-3); }
+#chords .chords__item h3 { margin-bottom: 6px; font-size: 26px; }
+@media (max-width: 899px) {
+  #chords .chords__head { grid-template-columns: minmax(0, 1fr); }
+  #chords .chords__art { font-size: min(9.4px, calc((100vw - 32px) / 36)); }
+  #chords .chords__list { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+}
+}

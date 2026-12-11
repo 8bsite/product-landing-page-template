@@ -1,0 +1,13 @@
+/* section:states: from the HTML version's <style data-8b-part="section:states"> block */
+@layer template.sections {
+#states { position: relative; z-index: 1; padding: var(--space-1) 0; }
+#states .states__inner { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 56px; align-items: center; }
+#states .states__head { display: grid; gap: 26px; align-content: start; }
+#states .states__keys { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 30px; }
+#states .states__slot { position: relative; }
+#states .states__slot::before { content: ""; position: absolute; inset: -11px; border: 1.5px solid var(--color-4); border-radius: calc(var(--radius-2) + 11px); }
+@media (max-width: 899px) {
+  #states .states__inner { grid-template-columns: minmax(0, 1fr); gap: 44px; }
+  #states .states__keys { order: -1; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 28px; padding-inline: 11px; }
+}
+}

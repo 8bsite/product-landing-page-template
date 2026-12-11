@@ -1,0 +1,22 @@
+/* section:faq: from the HTML version's <style data-8b-part="section:faq"> block */
+@layer template.sections {
+#faq { position: relative; padding: calc(var(--space-1) * .8) 0 var(--space-1); color: var(--color-1); }
+#faq .faq__flood { position: absolute; inset: 0; z-index: 0; background: var(--color-7); }
+#faq .faq__inner { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 56px; align-items: start; }
+#faq .faq__head { display: grid; gap: 22px; }
+#faq .faq__list { display: grid; gap: 14px; }
+#faq .faq__item { border-radius: var(--radius-2); background: linear-gradient(180deg, color-mix(in srgb, var(--color-7), var(--color-3) 5%), var(--color-7)); box-shadow: var(--shadow-4); font-size: 16px; }
+#faq .faq__item summary { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 16px 16px 16px 26px; cursor: pointer; list-style: none; font-family: var(--font-2); font-size: 18px; font-weight: 500; line-height: 1.35; }
+#faq .faq__item summary::-webkit-details-marker { display: none; }
+#faq .faq__item p { padding: 0 26px 24px; color: var(--color-8); }
+#faq .faq__item .m-key-3 .is-minus { display: none; }
+#faq .faq__item[open] .m-key-3__dent { opacity: 1; }
+#faq .faq__item[open] .m-key-3 .is-plus { display: none; }
+#faq .faq__item[open] .m-key-3 .is-minus { display: block; }
+#faq :focus-visible { outline-color: var(--color-1); }
+@media (max-width: 899px) {
+  #faq .faq__inner { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+  #faq .faq__item summary { font-size: 17px; padding-left: 20px; }
+  #faq .faq__item p { padding: 0 20px 20px; }
+}
+}
