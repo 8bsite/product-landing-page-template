@@ -14,7 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md, `previews
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
+- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference) and (scripting: enabled)` and `@supports (animation-timeline: view()) and (order: sibling-index())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - `style="--len:N"` = characters in that display line, spaces included: `HUSHKEY` is 7.
 - The product panel, the keys and the switches are HTML and CSS (with SVG outlines), not images: restyle them through the CSS variables and the .m-key* classes.
 - Colours and fonts are variables in `:root` (`data-8b-part="tokens"`): `--color-1` #e4e5e8 (page background, key faces), `--color-2` #232427 (body text, shadows), `--color-3` #fbfbfc (highlights on keys and headings), `--color-4` #8d8e93 (hairline outlines and contour lines), `--color-5` #55565b (embossed headings), `--color-6` #b4b5b9 (upper edge of the hero gradient), `--color-7` #2c2d31 (graphite FAQ, contact and footer bands), `--color-8` #a9abb0 (muted text on graphite), `--color-9` #121315 (deep shadows under graphite keys, buttons and headings); body text needs 4.5:1 contrast.
@@ -47,4 +47,4 @@ All demo text, never to be invented:
 - Without scroll-driven animations or with reduced motion, modes shows its four rooms as a grid (two by two, one column on phones) and chords shows the two keys already joined and pressed.
 
 ## Check
-375 and 1440 px, reduced motion on, a browser without scroll-driven animations (Firefox: the finished static layout), console clean; `data-8b-placeholder` and Hushkey left only in class names.
+375 and 1440 px, reduced motion on, a browser older than Chrome 138, Safari 26.2 or Firefox 159 (the finished static layout), console clean; `data-8b-placeholder` and Hushkey left only in class names.
